@@ -1,0 +1,182 @@
+/* 1. General page appearance */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. Main login container */
+.login-box {
+    background: white;
+    width: 330px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* 3. Headings */
+h2 {
+    color: #1e3c72;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+}
+
+/* 4. Input fields */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* 5. Buttons */
+button, .btn {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* 6. Hover effect */
+button:hover, .btn:hover {
+    background: #2a5298;
+}
+
+/* 7. Error messages */
+.error {
+    color: red;
+}
+
+/* 8. Links */
+a {
+    color: #245a91;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* STUDENT DASHBOARD */
+
+.dashboard-box {
+    background: white;
+    width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.dashboard-box h2 {
+    color: #1e3c72;
+}
+
+.welcome {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2a5298;
+}
+
+.dashboard-links {
+    margin: 20px 0;
+}
+
+.dashboard-btn {
+    display: block;
+    background: #eaf0fa;
+    color: #1e3c72;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.dashboard-btn:hover {
+    background: #d3e1f5;
+}
+
+.dashboard-box .btn {
+    margin-top: 20px;
+}
+
+
+/* LOGIN AND REGISTRATION PAGE */
+
+.auth-container {
+    width: 850px;
+    max-width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    position: relative;
+}
+
+.auth-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.auth-card h2 {
+    color: #1e3c72;
+}
+
+.auth-card p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.auth-card input {
+    width: 100%;
+    margin: 12px 0;
+}
+
+.auth-card button {
+    margin-top: 15px;
+}
+
+.auth-message {
+    grid-column: 1 / -1;
+    background: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.auth-message.success {
+    color: green;
+}
+
+.auth-message.error {
+    color: red;
+}
+
+/* MOBILE SCREEN */
+@media (max-width: 650px) {
+    .auth-container {
+        grid-template-columns: 1fr;
+        margin: 30px 0;
+    }
+}
